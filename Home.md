@@ -1,9 +1,8 @@
-# Project Title: JU Transport Requisition System.
+ 1. Team and Title Details  
+Project Title: JU Transport Requisition System   
 
-Project Members:
-
-1.Anjuman Ekra -
-2.MD Nafees Zaman
-3.Anik Talukder Bijoy
-4.AL Amin 
-
+Team Members:   
+  1. Al-Amin (ID: 382  Exam Roll:210902)   
+  2. Anjuman Ekra (ID: 2116 Exam Roll:202164)   
+  3. Anik Talukder Bijoy (ID: 2175 Exam Roll:202208)   
+  4. Md Nafees Zaman (ID: 2273 Exam Roll:202218)   
