@@ -9,3 +9,4 @@ Team Members:
 
 
   ![Use Case Diagram](images/use_case.jpg)
+  ![State Diagram](images/state_diagram.jpg)
