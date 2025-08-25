@@ -86,7 +86,15 @@ REPORTS / LOGOUT
   <br />
   <strong>Figure 2: Class Diagram</strong>
 </p>
-![WhatsApp Image 2025-08-25 at 12 02 15 PM](https://github.com/user-attachments/assets/eca7f879-1383-4971-a913-a01f1d8b341c)
+
+<!-- State Diagram -->
+<p align="center" style="margin-top: 20px; margin-bottom: 20px;">
+  <img src="https://github.com/user-attachments/assets/eca7f879-1383-4971-a913-a01f1d8b341c" alt="State Diagram" width="800" style="border: 1px solid #ccc; padding: 5px; background-color: #f9f9f9;" />
+  <br />
+  <strong>Figure: State Diagram of JU Transport Requisition System</strong>
+</p>
+
+
 
 <!-- Database Schema -->
 <p align="center" style="margin-top: 20px; margin-bottom: 20px;">
