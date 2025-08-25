@@ -74,24 +74,24 @@ REPORTS / LOGOUT
 
 
 <!-- Use Case Diagram -->
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/c58358de-d44a-48cf-a86d-9bafac8b7ad9" alt="Use Case Diagram" width="800" style="margin-bottom: 10px;" />
-  <br>
+<p align="center" style="margin-top: 20px; margin-bottom: 20px;">
+  <img src="https://github.com/user-attachments/assets/c58358de-d44a-48cf-a86d-9bafac8b7ad9" alt="Use Case Diagram" width="800" style="border: 1px solid #ccc; padding: 5px; background-color: #f9f9f9;" />
+  <br />
   <strong>Figure 1: Use Case Diagram</strong>
 </p>
 
 <!-- Class Diagram -->
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/5f2bb41c-093e-4bea-915e-315fe272de7a" alt="Class Diagram" width="800" />
+<p align="center" style="margin-top: 20px; margin-bottom: 20px;">
+  <img src="https://github.com/user-attachments/assets/5f2bb41c-093e-4bea-915e-315fe272de7a" alt="Class Diagram" width="800" style="border: 1px solid #ccc; padding: 5px; background-color: #f9f9f9;" />
   <br />
   <strong>Figure 2: Class Diagram</strong>
 </p>
 
 <!-- Database Schema -->
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/b38fc6ec-95ee-4d4b-b766-dcadabe9dd02" alt="Database Schema" width="800" />
+<p align="center" style="margin-top: 20px; margin-bottom: 20px;">
+  <img src="https://github.com/user-attachments/assets/b38fc6ec-95ee-4d4b-b766-dcadabe9dd02" alt="Database Schema" width="800" style="border: 1px solid #ccc; padding: 5px; background-color: #f9f9f9;" />
   <br />
-  <strong>Figure 4: Database Schema</strong>
+  <strong>Figure 3: Database Schema</strong>
 </p>
 
 
