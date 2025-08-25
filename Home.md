@@ -40,5 +40,97 @@ The **JU TRANSPORT REQUISITION SYSTEM** is a web-based platform designed to simp
     
 
 
-  ![Use Case Diagram](images/use_case.jpg)
-  ![State Diagram](images/state_diagram.jpg)
+  ## **4. USER INTERFACE**
+
+The **JU TRANSPORT REQUISITION SYSTEM** user interface (UI) is designed to be **simple, clean, and user-friendly** while following university branding. Below are the main screens and their details:  
+
+---
+
+### **HOMEPAGE**  
+- **VISUALS:** JU logo, project title, welcome message, login/register buttons.  
+- **AUDIO:** Soft click sound when selecting options.  
+
+---
+
+### **LOGIN / REGISTER SCREEN**  
+- **FIELDS:** User ID / Email, Password.  
+- **BUTTONS:** Login, Register, Forgot Password.  
+- **VISUALS:** Error messages highlighted in red for invalid input.  
+- **AUDIO:** Warning beep for incorrect login.  
+
+---
+
+### **USER DASHBOARD**  
+- **OPTIONS:** Create New Requisition, View My Requests, Notifications.  
+- **VISUALS:** Clean layout with request list (colored status indicators: Green = Approved, Yellow = Pending, Red = Rejected).  
+- **AUDIO:** Confirmation sound on successful requisition submission.  
+
+---
+
+### **ADMIN DASHBOARD**  
+- **OPTIONS:** View Pending Requests, Approve/Reject, Generate Reports.  
+- **VISUALS:** Tabular format of requisitions with action buttons.  
+- **AUDIO:** Notification sound when new requests arrive.  
+
+---
+
+### **REQUISITION FORM SCREEN**  
+- **FIELDS:** Name, Department, Date, Time, Pickup Point, Drop-off Point, Vehicle Type.  
+- **VISUALS:** Form validation with highlighted errors.  
+- **AUDIO:** Success sound on submission.  
+
+---
+
+### **STATUS TRACKING SCREEN**  
+- **VISUALS:** Request history with status (Approved, Pending, Rejected) shown in colored tags.  
+- **AUDIO:** Notification alert when status changes.  
+
+---
+
+### **NOTIFICATIONS SCREEN**  
+- **VISUALS:** Popup or alert banner for new updates.  
+- **AUDIO:** Short notification sound.  
+
+---
+
+### **REPORTS / CLOSING SCREEN**  
+- **VISUALS:** Download or print requisition summary, logout option.  
+- **AUDIO:** Logout sound or simple click.  
+
+---
+  
+
+## **3. PROJECT FLOW SCREENS AND FLOW**
+
+The **JU TRANSPORT REQUISITION SYSTEM** consists of a set of connected screens through which users and administrators interact. Below is the project flow:  
+
+---
+
+### **MAIN SCREENS**
+1. **HOMEPAGE** – Welcome message, login/register options.  
+2. **LOGIN / REGISTER SCREEN** – User authentication (students, faculty, admin).  
+3. **DASHBOARD**  
+   - **USER DASHBOARD:** Create new requisition, view request status, check notifications.  
+   - **ADMIN DASHBOARD:** View pending requests, approve/reject requisitions, manage reports.  
+4. **REQUISITION FORM SCREEN** – Submit details (date, time, pickup, drop-off, vehicle type).  
+5. **STATUS TRACKING SCREEN** – Displays approved, pending, and rejected requests.  
+6. **NOTIFICATION SCREEN** – Alerts for approvals, rejections, or updates.  
+7. **REPORTS / CLOSING SCREEN** – Download requisition summary, generate reports, logout.  
+
+---
+
+### **FLOW DIAGRAM (TEXT-BASED)**
+
+HOMEPAGE  
+   ↓  
+LOGIN / REGISTER  
+   ↓  
+DASHBOARD  
+   ├── USER: Create Requisition → Submit → STATUS TRACKING  
+   │         ↳ Notifications (Approval / Rejection)  
+   │  
+   └── ADMIN: View Requests → Approve / Reject  
+             ↳ Notifications sent to User  
+   ↓  
+REPORTS / LOGOUT  
+
