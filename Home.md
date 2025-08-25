@@ -82,10 +82,18 @@ REPORTS / LOGOUT
 
 <!-- Class Diagram -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f2bb41c-093e-4bea-915e-315fe272de7a" alt="Class Diagram" width="800" style="margin-bottom: 10px;" />
-  <br>
-  <strong>Figure 2: Class Diagram</strong>
+  <img src="https://github.com/user-attachments/assets/5f2bb41c-093e-4bea-915e-315fe272de7a" alt="Class Diagram" width="800" />
+  <br />
+  <strong>Figure 1: Class Diagram</strong>
 </p>
+
+<!-- Database Schema -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b38fc6ec-95ee-4d4b-b766-dcadabe9dd02" alt="Database Schema" width="800" />
+  <br />
+  <strong>Figure 2: Database Schema</strong>
+</p>
+
 
 
 
