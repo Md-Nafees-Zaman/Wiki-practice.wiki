@@ -71,10 +71,12 @@ DASHBOARD
              ↳ Notifications sent to User  
    ↓  
 REPORTS / LOGOUT  
+
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c58358de-d44a-48cf-a86d-9bafac8b7ad9" alt="Use Case Diagram" width="800" />
   <br>
-  <b>Figure 2: Use Case Diagram.</b>
+  <b>Figure 1: Use Case Diagram.</b>
 </p>
 
 
