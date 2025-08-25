@@ -73,20 +73,20 @@ DASHBOARD
 REPORTS / LOGOUT  
 
 
+<!-- Use Case Diagram -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c58358de-d44a-48cf-a86d-9bafac8b7ad9" alt="Use Case Diagram" width="800" />
+  <img src="https://github.com/user-attachments/assets/c58358de-d44a-48cf-a86d-9bafac8b7ad9" alt="Use Case Diagram" width="800" style="margin-bottom: 10px;" />
   <br>
-  <b>Figure 1: Use Case Diagram.</b>
+  <strong>Figure 1: Use Case Diagram</strong>
 </p>
 
-
-
-
+<!-- Class Diagram -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f2bb41c-093e-4bea-915e-315fe272de7a" alt="Class Diagram" />
+  <img src="https://github.com/user-attachments/assets/5f2bb41c-093e-4bea-915e-315fe272de7a" alt="Class Diagram" width="800" style="margin-bottom: 10px;" />
   <br>
-  <b>Figure 2: Class Diagram.</b>
+  <strong>Figure 2: Class Diagram</strong>
 </p>
+
 
 
     
