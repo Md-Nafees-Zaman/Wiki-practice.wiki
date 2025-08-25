@@ -134,5 +134,61 @@ The **JU TRANSPORT REQUISITION SYSTEM** user interface (UI) is designed to be **
 - **AUDIO:** Logout sound or simple click.  
 
 ---
-  
+  ## **5. USAGE**
+
+The **JU TRANSPORT REQUISITION SYSTEM** is designed to handle the complete transport requisition workflow for both users and administrators. Below are the key mechanics and flows:  
+
+---
+
+### **USER USAGE FLOW**  
+
+1. **LOGIN**  
+   - Users enter their ID/Email and Password.  
+   - On successful login, redirected to the **User Dashboard**.  
+   - Invalid credentials trigger an **error alert**.  
+
+2. **CREATE NEW REQUISITION**  
+   - Fill in the **Requisition Form**: Name, Department, Date, Time, Pickup/Drop-off Points, Vehicle Type.  
+   - Submit the form → A **confirmation message** is displayed.  
+   - Requisition is stored in the database and sent to the **Admin Dashboard** for approval.  
+
+3. **STATUS TRACKING**  
+   - Users can view all submitted requests.  
+   - Each request shows a **status tag**:  
+     - **Green:** Approved  
+     - **Yellow:** Pending  
+     - **Red:** Rejected  
+   - Users receive **notifications** on approval/rejection.  
+
+4. **LOGOUT**  
+   - Ends the session and returns the user to the **Homepage**.  
+
+---
+
+### **ADMIN USAGE FLOW**  
+
+1. **LOGIN**  
+   - Admin logs in with secure credentials.  
+   - Redirected to **Admin Dashboard** to view pending requests.  
+
+2. **MANAGE REQUISITIONS**  
+   - Admin reviews each request and can **Approve** or **Reject**.  
+   - Decisions automatically trigger **notifications** to the respective user.  
+
+3. **GENERATE REPORTS**  
+   - Admin can download or print **requisition summaries** for record-keeping.  
+
+4. **LOGOUT**  
+   - Ends the admin session and returns to **Homepage**.  
+
+---
+
+### **EVENTS AND RULES**  
+- Only logged-in users can submit requisitions.  
+- Requests must include **valid date and route**.  
+- Admin actions update request status and send notifications.  
+- All interactions are logged for transparency and tracking.  
+
+---
++
 
