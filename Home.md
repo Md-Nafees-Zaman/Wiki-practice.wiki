@@ -1,6 +1,6 @@
 
 
-<h2 align="center">🚍 JU Transport Requisition System 🚍</h2>
+<h2 align="center"> JU Transport Requisition System </h2>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/35e476ba-285b-46b9-a6da-182c83b9e12b" alt="JUH" width="400">
@@ -72,6 +72,12 @@ DASHBOARD
    ↓  
 REPORTS / LOGOUT  
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5f2bb41c-093e-4bea-915e-315fe272de7a" alt="Class Diagram" />
+  <br>
+  <b>Figure 1: Class Diagram.</b>
+</p>
 
 
     
