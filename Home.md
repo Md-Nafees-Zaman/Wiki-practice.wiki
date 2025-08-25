@@ -190,5 +190,37 @@ The **JU TRANSPORT REQUISITION SYSTEM** is designed to handle the complete trans
 - All interactions are logged for transparency and tracking.  
 
 ---
-+
+## **6. ASSETS**
+
+The **JU TRANSPORT REQUISITION SYSTEM** requires a set of visual and audio assets to enhance usability and user experience.  
+
+---
+
+### **IMAGES / ICONS**  
+1. **JU Logo** – For Homepage and Dashboard headers.  
+2. **Homepage Banner / Background** – Optional, university-themed visual.  
+3. **Buttons / Icons:**  
+   - Login / Logout  
+   - Register  
+   - Submit  
+   - Approve / Reject  
+   - Notifications / Alerts  
+   - Requisition Form fields  
+4. **Status Indicators:**  
+   - Green tag → Approved  
+   - Yellow tag → Pending  
+   - Red tag → Rejected  
+5. **Dashboard Layouts / Tables** – Optional screenshots or UI wireframes.  
+
+---
+
+### **SOUNDS / AUDIO**  
+1. **Click sound** – For buttons and interactions.  
+2. **Notification alert** – For approval, rejection, or updates.  
+3. **Error beep** – For invalid input or failed login.  
+4. **Submission confirmation sound** – When a requisition is successfully submitted.  
+5. **Logout sound** – Optional, when user/admin logs out.  
+
+---
+
 
