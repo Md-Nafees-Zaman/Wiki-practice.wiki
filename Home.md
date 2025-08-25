@@ -76,7 +76,7 @@ REPORTS / LOGOUT
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5f2bb41c-093e-4bea-915e-315fe272de7a" alt="Class Diagram" />
   <br>
-  <b>Figure 1: Class Diagram.</b>
+  <b>Figure 2: Class Diagram.</b>
 </p>
 
 
