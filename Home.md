@@ -91,7 +91,7 @@ REPORTS / LOGOUT
 <p align="center" style="margin-top: 20px; margin-bottom: 20px;">
   <img src="https://github.com/user-attachments/assets/eca7f879-1383-4971-a913-a01f1d8b341c" alt="State Diagram" width="800" style="border: 1px solid #ccc; padding: 5px; background-color: #f9f9f9;" />
   <br />
-  <strong>Figure: State Diagram of JU Transport Requisition System</strong>
+  <strong>Figure 3: State Diagram</strong>
 </p>
 
 
@@ -100,7 +100,7 @@ REPORTS / LOGOUT
 <p align="center" style="margin-top: 20px; margin-bottom: 20px;">
   <img src="https://github.com/user-attachments/assets/b38fc6ec-95ee-4d4b-b766-dcadabe9dd02" alt="Database Schema" width="800" style="border: 1px solid #ccc; padding: 5px; background-color: #f9f9f9;" />
   <br />
-  <strong>Figure 3: Database Schema</strong>
+  <strong>Figure 4: Database Schema</strong>
 </p>
 
 
