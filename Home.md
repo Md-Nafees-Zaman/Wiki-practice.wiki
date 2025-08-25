@@ -86,6 +86,7 @@ REPORTS / LOGOUT
   <br />
   <strong>Figure 2: Class Diagram</strong>
 </p>
+![WhatsApp Image 2025-08-25 at 12 02 15 PM](https://github.com/user-attachments/assets/eca7f879-1383-4971-a913-a01f1d8b341c)
 
 <!-- Database Schema -->
 <p align="center" style="margin-top: 20px; margin-bottom: 20px;">
