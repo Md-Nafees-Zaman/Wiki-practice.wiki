@@ -37,6 +37,42 @@ The **JU TRANSPORT REQUISITION SYSTEM** is a web-based platform designed to simp
   - **Error beep** for invalid inputs or login failures  
 
 ---
+
+## **3. PROJECT FLOW SCREENS AND FLOW**
+
+The **JU TRANSPORT REQUISITION SYSTEM** consists of a set of connected screens through which users and administrators interact. Below is the project flow:  
+
+---
+
+### **MAIN SCREENS**
+1. **HOMEPAGE** – Welcome message, login/register options.  
+2. **LOGIN / REGISTER SCREEN** – User authentication (students, faculty, admin).  
+3. **DASHBOARD**  
+   - **USER DASHBOARD:** Create new requisition, view request status, check notifications.  
+   - **ADMIN DASHBOARD:** View pending requests, approve/reject requisitions, manage reports.  
+4. **REQUISITION FORM SCREEN** – Submit details (date, time, pickup, drop-off, vehicle type).  
+5. **STATUS TRACKING SCREEN** – Displays approved, pending, and rejected requests.  
+6. **NOTIFICATION SCREEN** – Alerts for approvals, rejections, or updates.  
+7. **REPORTS / CLOSING SCREEN** – Download requisition summary, generate reports, logout.  
+
+---
+
+### **FLOW DIAGRAM (TEXT-BASED)**
+
+HOMEPAGE  
+   ↓  
+LOGIN / REGISTER  
+   ↓  
+DASHBOARD  
+   ├── USER: Create Requisition → Submit → STATUS TRACKING  
+   │         ↳ Notifications (Approval / Rejection)  
+   │  
+   └── ADMIN: View Requests → Approve / Reject  
+             ↳ Notifications sent to User  
+   ↓  
+REPORTS / LOGOUT  
+
+
     
 
 
@@ -99,38 +135,4 @@ The **JU TRANSPORT REQUISITION SYSTEM** user interface (UI) is designed to be **
 
 ---
   
-
-## **3. PROJECT FLOW SCREENS AND FLOW**
-
-The **JU TRANSPORT REQUISITION SYSTEM** consists of a set of connected screens through which users and administrators interact. Below is the project flow:  
-
----
-
-### **MAIN SCREENS**
-1. **HOMEPAGE** – Welcome message, login/register options.  
-2. **LOGIN / REGISTER SCREEN** – User authentication (students, faculty, admin).  
-3. **DASHBOARD**  
-   - **USER DASHBOARD:** Create new requisition, view request status, check notifications.  
-   - **ADMIN DASHBOARD:** View pending requests, approve/reject requisitions, manage reports.  
-4. **REQUISITION FORM SCREEN** – Submit details (date, time, pickup, drop-off, vehicle type).  
-5. **STATUS TRACKING SCREEN** – Displays approved, pending, and rejected requests.  
-6. **NOTIFICATION SCREEN** – Alerts for approvals, rejections, or updates.  
-7. **REPORTS / CLOSING SCREEN** – Download requisition summary, generate reports, logout.  
-
----
-
-### **FLOW DIAGRAM (TEXT-BASED)**
-
-HOMEPAGE  
-   ↓  
-LOGIN / REGISTER  
-   ↓  
-DASHBOARD  
-   ├── USER: Create Requisition → Submit → STATUS TRACKING  
-   │         ↳ Notifications (Approval / Rejection)  
-   │  
-   └── ADMIN: View Requests → Approve / Reject  
-             ↳ Notifications sent to User  
-   ↓  
-REPORTS / LOGOUT  
 
